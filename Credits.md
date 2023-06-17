@@ -1,0 +1,67 @@
+**Following links may contain NSFW contents. Use them at your own risk.**
+
+***
+
+* **[AR Team](https://www.pixiv.net/artworks/86652699)**
+> uck_eck_uck 
+
+> eLLine
+
+* **[PPSh-41](https://www.pixiv.net/artworks/90206045)**
+> Anon03361462
+
+* **[Super SASS](https://www.pixiv.net/artworks/100620460)**
+> マキス
+
+* **[9A-91](https://www.pixiv.net/artworks/90363043)**
+> keiyuu
+
+* **[Suomi](https://www.pixiv.net/artworks/98488851)**
+> keiyuu
+
+* **[SP9](https://www.pixiv.net/artworks/103353470)**
+> IW4R
+
+* **[Saiga-12](https://www.pixiv.net/artworks/81321649)**
+> 阡陌菌
+
+* **[P90](https://www.pixiv.net/artworks/80309864)**
+> 阡陌菌
+
+* **[RFB](https://www.pixiv.net/artworks/81661321)**
+> NxhardcorE
+
+* **[Dima](https://www.pixiv.net/artworks/101258624)**
+> Loyalists
+
+* **[Sten MkII](https://www.pixiv.net/artworks/100615617)**
+> Loyalists
+
+* **[Commander](https://www.pixiv.net/artworks/107278484)**
+> Loyalists
+
+* **[Sangvis Units](https://emptyskk.gumroad.com/l/sangvisunits_pack1?layout=profile)**
+> empty
+
+* **[Destroyer](https://www.pixiv.net/artworks/101612557)**
+> BasicallyImEric
+
+* **[Dreamer](https://www.pixiv.net/artworks/101612557)**
+> BasicallyImEric
+
+***
+* **[Room Clearing](https://twitter.com/GTO_Mason2/status/1390980727085223941)**
+> ゴトー
+***
+* Producer
+> Loyalists
+
+* 3D Artists
+> Meru-San
+> nuv
+
+* Special Thanks
+> X Labs
+> quaK
+> MICA Team
+> Amy Tsurimi
