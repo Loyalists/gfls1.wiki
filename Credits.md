@@ -19,6 +19,11 @@
 * **[G11](https://www.pixiv.net/artworks/82379826)**
 > Carlos
 
+* **[MP7](https://twitter.com/wrinklenamics/status/1634004657210290176)**
+> Wrinkle
+
+> Noveske
+
 * **[PPSh-41](https://www.pixiv.net/artworks/90206045)**
 > Anon03361462
 
