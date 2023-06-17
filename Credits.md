@@ -72,6 +72,8 @@
 * **[Sangvis Units](https://emptyskk.gumroad.com/l/sangvisunits_pack1?layout=profile)**
 > empty
 
+> 革命瞭望獭
+
 * **[Destroyer](https://www.pixiv.net/artworks/101612557)**
 > BasicallyImEric
 
