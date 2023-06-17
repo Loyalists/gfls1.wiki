@@ -57,8 +57,8 @@
 * **[M14](https://nxhardcore.gumroad.com/l/1220M14?layout=profile)**
 > NxhardcorE
 
-* **SV-98**
-> ameki
+* **[SV-98](https://ameki0625.fanbox.cc/posts/6172861)**
+> Ameki
 
 > 革命瞭望獭
 
