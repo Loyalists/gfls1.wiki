@@ -58,10 +58,14 @@
 
 * 3D Artists
 > Meru-San
+
 > nuv
 
 * Special Thanks
 > X Labs
+
 > quaK
+
 > MICA Team
+
 > Amy Tsurimi
