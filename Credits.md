@@ -43,6 +43,18 @@
 * **[RFB](https://www.pixiv.net/artworks/81661321)**
 > NxhardcorE
 
+* **[SPAS-12](https://nxhardcore.gumroad.com/l/wzZcI?layout=profile)**
+> NxhardcorE
+
+* **[G36C](https://nxhardcore.gumroad.com/l/0121G36CFPK?layout=profile)**
+> NxhardcorE
+
+* **[M14](https://nxhardcore.gumroad.com/l/1220M14?layout=profile)**
+> NxhardcorE
+
+* **SV-98**
+> ameki
+
 * **[Dima](https://www.pixiv.net/artworks/101258624)**
 > Loyalists
 
