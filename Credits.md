@@ -7,6 +7,18 @@
 
 > eLLine
 
+* **[HK416](https://www.pixiv.net/artworks/91766904)**
+> Aerk
+
+* **[UMP9](https://www.pixiv.net/artworks/90953921)**
+> Aerk
+
+* **[UMP45](https://twitter.com/fuku_1028_)**
+> FUKU
+
+* **[G11](https://www.pixiv.net/artworks/82379826)**
+> Carlos
+
 * **[PPSh-41](https://www.pixiv.net/artworks/90206045)**
 > Anon03361462
 
